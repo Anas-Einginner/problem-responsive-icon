@@ -1,0 +1,287 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+  outline: none;
+}
+:root {
+  --color-dark: #0f2025;
+  --color-light: #e0e1e1;
+  --color-gray: #b5b3b0;
+  --color-warm: #908278;
+  --color-brown: #574b44;
+  --color-bg: #fcfbfa;
+  --color-yallow:#ffd900;
+}
+
+body {
+  font-family: "IBM Plex Mono", "Courier New", monospace;
+  background-color: var(--color-bg);
+  color: var(--color-dark);
+}
+
+/* start main-header */
+#main-header {
+  background-color: #fdfdfd; /* خلفية فاتحة جداً */
+  background-image: linear-gradient(
+      to right,
+      rgba(0, 0, 0, 0.05) 1px,
+      transparent 1px
+    ),
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.05) 1px, transparent 1px);
+  background-size: 40px 40px; /* حجم المربعات */
+  min-height: 100vh;
+  min-width: 100%;
+  padding: 32px 0 66px 0;
+}
+.main-hero {
+  min-width: 100%;
+  min-height: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  padding-left: 300px;
+}
+.main-1 {
+  width: 50%;
+}
+.logo {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 20px;
+  align-items: center;
+  padding-left: 300px;
+  padding-top: 40px;
+}
+.logo img {
+  width: 50px;
+  height: 50px;
+  margin-right: 10px;
+}
+#main-header .logo h3 {
+  font-size: 24px;
+  color: var(--color-dark);
+}
+.desc {
+  margin-top: 50px;
+  width: 100%;
+}
+.desc h1 {
+  font-size: 50px;
+  font-weight: bolder;
+  background: linear-gradient(107deg, #ff9a60 -11.37%, #062630 61.84%);
+  background-clip: text;
+  color: transparent;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+.desc p {
+  font-size: 20px;
+  color: var(--color-brown);
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+.main-btn {
+  margin-top: 50px;
+  margin-bottom: 60px;
+}
+.main-btn button {
+  background: linear-gradient(90deg, #ff9a60 0%, #062630 100%);
+  border: none;
+  color: var(--color-light);
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.person-developer {
+  display: flex;
+  gap: 30px;
+  margin-top: 20px;
+}
+.person-developer .person-image {
+  display: flex;
+}
+.person-developer .person-image img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.person-developer .desc-person {
+  display: flex;
+  gap: 10px;
+  list-style: none;
+  flex-direction: column;
+}
+.person-developer .desc-person ul {
+  display: flex;
+  gap: 10px;
+  list-style: none;
+  flex-direction: row;
+}
+.person-developer .desc-person ul li i {
+  color: var(--color-yallow);
+}
+.person-developer .desc-person span{
+  color: var(--color-dark);
+}
+#main-header .main-2 {
+  min-width: 50%;
+}
+
+.main-2 img {
+  max-width: 600px;
+  max-height: 760px;
+  border-radius: 20px;
+  object-fit: cover;
+}
+
+/* end main-header */
+
+/* ------------------------------------------------------------------------------------------------------------------------------------------------*/
+/* ------------------------------------------------------------------------------------------------------------------------------------------------*/
+/* ------------------------------------------------------------------------------------------------------------------------------------------------*/
+
+/* start hero */
+#hero {
+  min-height: 90vh;
+  display: flex;
+  justify-content: space-evenly;
+}
+#hero img {
+  max-width: 800px;
+  max-height: 800px;
+  border-radius: 20px;
+  object-fit: cover;
+
+  margin-top: 150px;
+}
+#hero .point {
+  margin-top: 200px;
+  max-width: 700px;
+}
+#hero .point h2 {
+  font-size: 50px;
+  font-weight: 900;
+  margin-bottom: 40px;
+  color: --var(--color-dark);
+}
+#hero .point-1,
+.point-2,
+.point-3,
+.point-4 {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 50px 50px 50px 0px;
+}
+#hero .point i {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  padding: 0px 15px;
+  font-size: 25px;
+  border: 2px var(--color-dark) solid;
+  border-radius: 5px;
+}
+#hero .point h4 {
+  color: var(--color-dark);
+  font-size: 25px;
+  font-weight: 900;
+}
+/* end hero */
+#book-club {
+  height: 90vh;
+  margin-top: 100px;
+}
+.des-club-img {
+  display: flex;
+  justify-content: space-evenly;
+}
+.des-club-img img {
+  width: 800px;
+  height: 800px;
+  border-radius: 20px;
+  object-fit: cover;
+  margin-top: 150px;
+  position: relative;
+  z-index: 1;
+}
+.des-club-img .des-club {
+  width: 40%;
+  margin-top: 300px;
+}
+.des-club-img .des-club h2 {
+  font-size: 75px;
+  margin-bottom: 50px;
+  color: var(--color-dark);
+}
+.des-club-img .des-club h2 span {
+  border: 5px solid rgb(255, 251, 0);
+  border-radius: 82% 41%;
+}
+.des-club-img .des-club p {
+  font-size: 20px;
+  line-height: 2;
+  color: var(--color-dark);
+}
+#book-club .icon-developer{
+  position: relative;
+}
+#book-club .icon-developer .js-icon {
+  background: rgb(0, 132, 255);
+  border-radius: 50%;
+  width: 80px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  right: 900px;
+  bottom: -13px;
+  z-index: 4;
+}
+.js-icon i {
+  color: rgb(252, 252, 252);
+  font-size: 40px;
+}
+#book-club .icon-developer .github-icon {
+  border-radius: 50%;
+  width: 80px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  z-index: 3;
+  bottom: -92px;
+  right: 950px;
+}
+.github-icon i {
+  font-size: 40px;
+}
+#book-club .icon-developer .react-icon {
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  z-index: 3;
+  bottom: -71px;
+  right: 865px;
+  background-color: rgb(7 178 255 );
+}
+.react-icon i {
+  font-size: 30px;
+  color:white ;
+
+}
